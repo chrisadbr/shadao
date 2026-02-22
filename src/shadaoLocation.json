@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Location A",
+        "description": "This is the first marker location.",
+        "marker-color": "#ff0000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4183, 37.7752]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Location B",
+        "description": "This is the second marker location.",
+        "marker-color": "#00ff00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4184, 37.7753]
+      }
+    }
+  ]
+}
